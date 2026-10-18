@@ -1,6 +1,6 @@
 cask "dora" do
-  version "0.42.1"
-  sha256 "214023c20090173b5d5f4b5adbd3d045e575a939c95917950e41f7b195a7a961"
+  version "0.42.2"
+  sha256 "1060512372fb1af5fe682342348c2034494ebf1fc65d231efc4cbaeecd9afb7a"
 
   url "https://github.com/remcostoeten/dora/releases/download/v#{version}/Dora_#{version}_aarch64.dmg"
   name "Dora"
