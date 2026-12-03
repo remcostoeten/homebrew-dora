@@ -1,8 +1,8 @@
 cask "dora" do
-  version "0.45.0"
-  sha256 "6a3d392d6744123395b6699f3625a938e8a4f94200a5c35ae7430c19c54a2039"
+  version "0.46.1"
+  sha256 "17a1d297f472162290fc921ba7f675e20c6fbadc783e3a0383b9a12ed8ec315c"
 
-  url "https://github.com/remcostoeten/dora/releases/download/v0.45.0/Dora_0.45.0_universal.dmg"
+  url "https://github.com/remcostoeten/dora/releases/download/v0.46.1/Dora_0.46.1_universal.dmg"
   name "Dora"
   desc "Database client for PostgreSQL, MySQL, SQLite, libSQL, D1 and DuckDB"
   homepage "https://github.com/remcostoeten/dora"
